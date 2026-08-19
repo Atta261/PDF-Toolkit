@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pdf-toolkit-online.vercel.app/sitemap.xml
